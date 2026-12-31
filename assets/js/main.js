@@ -91,8 +91,7 @@
           document.body.appendChild(ta);
           ta.select();
           try {
-            document.execCommand("copy");
-            copied = true;
+            copied = Boolean(document.execCommand("copy"));
           } catch (_) {
             copied = false;
           }
