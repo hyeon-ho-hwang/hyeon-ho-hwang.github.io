@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hyeon-Ho Hwang — Computational Psychiatry &amp; Quantitative EEG</title>
+  <meta name="description" content="Academic homepage of Hyeon-Ho Hwang, Ph.D. Candidate in Human-Computer Interaction at Hanyang University (Digital Healthcare Laboratory). Research in computational psychiatry, quantitative EEG biomarkers, nonlinear EEG dynamics, microstates, and machine learning.">
+  <meta name="author" content="Hyeon-Ho Hwang">
+  <link rel="canonical" href="https://hyeon-ho-hwang.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hyeon-Ho Hwang — Computational Psychiatry &amp; Quantitative EEG">
+  <meta property="og:description" content="Ph.D. Candidate at Hanyang University researching quantitative EEG biomarkers, nonlinear dynamics, microstates, and machine learning in mood and psychotic disorders.">
+  <meta property="og:url" content="https://hyeon-ho-hwang.github.io/">
+  <meta property="og:image" content="https://hyeon-ho-hwang.github.io/assets/img/profile.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("hhh-theme");
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Hyeon-Ho Hwang",
+    "url": "https://hyeon-ho-hwang.github.io/",
+    "image": "https://hyeon-ho-hwang.github.io/assets/img/profile.jpg",
+    "jobTitle": "Ph.D. Candidate in Human-Computer Interaction",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Hanyang University",
+      "url": "https://dhl.hanyang.ac.kr/"
+    },
+    "sameAs": [
+      "https://orcid.org/0009-0006-3563-3782",
+      "https://scholar.google.com/citations?user=uF0GfqIAAAAJ",
+      "https://github.com/hyeon-ho-hwang",
+      "https://www.linkedin.com/in/hyeon-ho-hwang"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="site-brand" href="./">Hyeon-Ho Hwang</a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#about" class="active">About</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#code">Code</a></li>
+          <li><a href="cv/">CV</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-shell">
+    <aside class="profile-sidebar" aria-label="Researcher profile">
+      <div class="avatar-wrap">
+        <img src="assets/img/profile.jpg" alt="Portrait of Hyeon-Ho Hwang" width="164" height="164">
+      </div>
+      <h1 class="profile-name">Hyeon-Ho Hwang</h1>
+      <p class="profile-role">Ph.D. Candidate</p>
+      <p class="profile-affil">
+        Department of Human-Computer Interaction<br>
+        <a href="https://dhl.hanyang.ac.kr/" target="_blank" rel="noopener noreferrer">Digital Healthcare Laboratory</a><br>
+        Hanyang University
+      </p>
+
+      <ul class="profile-meta">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span>ERICA Campus, Ansan, South Korea</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/>
+          </svg>
+          <a href="mailto:his8678@gmail.com">his8678@gmail.com</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+          <span>Advisor: Prof. Sungkean Kim</span>
+        </li>
+      </ul>
+
+      <div class="profile-links" aria-label="Academic profiles">
+        <a class="profile-link-btn" href="https://scholar.google.com/citations?user=uF0GfqIAAAAJ" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z"/></svg>
+          <span>Scholar</span>
+        </a>
+        <a class="profile-link-btn" href="https://orcid.org/0009-0006-3563-3782" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></svg>
+          <span>ORCID</span>
+        </a>
+        <a class="profile-link-btn" href="https://github.com/hyeon-ho-hwang" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a class="profile-link-btn" href="https://www.linkedin.com/in/hyeon-ho-hwang" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+
+      <a class="cv-cta" href="cv/">
+        <span>Curriculum Vitae</span>
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+    </aside>
+
+    <main class="main-content">
+      <section id="about" class="section">
+        <h2 class="section-title">About</h2>
+        <div class="prose">
+          <p>
+            I am a Ph.D. candidate in the Integrated M.S.&ndash;Ph.D. Program in the Department of Human-Computer Interaction at Hanyang University, conducting research in the <a href="https://dhl.hanyang.ac.kr/" target="_blank" rel="noopener noreferrer">Digital Healthcare Laboratory</a> (ERICA Campus, Ansan, South Korea) under the supervision of Prof. Sungkean Kim.
+          </p>
+          <p>
+            My research focuses on quantitative electroencephalography (EEG) signal processing, nonlinear brain dynamics, functional brain network modeling, and leakage-controlled machine learning in psychiatric disorders. In collaboration with clinical psychiatry teams at Soonchunhyang University Cheonan Hospital (Prof. Ji Sun Kim) and Inje University Ilsan Paik Hospital (Prof. Seung-Hwan Lee), I investigate candidate EEG biomarkers for differentiating major depressive disorder, bipolar disorder, and schizophrenia, predicting longitudinal conversion from major depressive disorder to bipolar II disorder, and distinguishing patients with suicide attempts from those with suicidal ideation.
+          </p>
+        </div>
+
+        <div class="focus-grid" aria-label="Research focus areas">
+          <div class="focus-card">
+            <h3>Computational Psychiatry</h3>
+            <p>Quantitative EEG biomarkers across major depressive disorder, bipolar disorder, schizophrenia, and suicidal behavior.</p>
+          </div>
+          <div class="focus-card">
+            <h3>Nonlinear EEG Dynamics</h3>
+            <p>Multiscale sample, fuzzy, and permutation entropy; cross-sample entropy; and spatiotemporal information-based similarity (STIBS).</p>
+          </div>
+          <div class="focus-card">
+            <h3>Microstates &amp; Connectivity</h3>
+            <p>Resting-state EEG microstate dynamics, finite-sample-unbiased squared phase lag index, and network-based statistic inference.</p>
+          </div>
+          <div class="focus-card">
+            <h3>Clinical Machine Learning</h3>
+            <p>Repeated nested cross-validation, permutation inference, explainable modeling (SHAP), and reproducible EEG pipelines.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="highlights" class="section">
+        <h2 class="section-title">Recent Highlights</h2>
+        <ul class="news-list">
+          <li class="news-item">
+            <span class="news-date">2026-12</span>
+            <span>First-authored article on 5-class resting-state EEG microstates and unbiased squared PLI published online in <em>European Archives of Psychiatry and Clinical Neuroscience</em> (Vol. 277, Issue 1, 2027).</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026-11</span>
+            <span>First-authored 3-year prospective cohort study on STIBS EEG biomarkers for bipolar II conversion published online in <em>International Journal of Bipolar Disorders</em>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026-05</span>
+            <span>First-authored article on entropy-derived EEG biomarkers in drug-na&iuml;ve mood disorder patients published in <em>CNS Spectrums</em>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026-03</span>
+            <span>Co-first-authored article on task-evoked Go/No-Go EEG permutation entropy in major depressive disorder published in <em>European Archives of Psychiatry and Clinical Neuroscience</em>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025-12</span>
+            <span>Co-first-authored article published in <em>Journal of Psychiatry and Neuroscience</em>; received Best Poster Award at the 12th Annual Meeting of KSEN (Seoul).</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025-04</span>
+            <span>First-authored article on multiscale fuzzy entropy and relative power differentiating schizophrenia and bipolar disorder published in <em>Translational Psychiatry</em>.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="publications" class="section">
+        <h2 class="section-title">
+          <span>Selected Publications</span>
+          <span class="section-subtitle">8 peer-reviewed journal articles</span>
+        </h2>
+        <p class="pub-note">
+          * denotes equal contribution (co-first authorship). Ordered reverse-chronologically by publication date.
+        </p>
+
+        <div class="filter-bar" role="group" aria-label="Filter publications">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All (8)</button>
+          <button class="filter-btn" type="button" data-filter="first" aria-pressed="false">First Author (4)</button>
+          <button class="filter-btn" type="button" data-filter="co-first" aria-pressed="false">Co-First Author (3)</button>
+          <button class="filter-btn" type="button" data-filter="co-author" aria-pressed="false">Co-Author (1)</button>
+          <button class="filter-btn" type="button" data-filter="code" aria-pressed="false">With Code (5)</button>
+        </div>
+
+        <ol class="pub-list">
+          <li class="pub-item" data-role="first" data-code="true">
+            <div class="pub-header">
+              <span class="pub-year">2027</span>
+              <span class="pub-role">First Author</span>
+            </div>
+            <h3 class="pub-title">Shared and distinct EEG microstate patterns and functional connectivity in major depressive disorder, bipolar disorder, and schizophrenia</h3>
+            <p class="pub-authors"><strong>Hyeon-Ho Hwang</strong>, Kang-Min Choi, Chaeyeon Yang, Seunghu Kim, Sungkean Kim, Seung-Hwan Lee</p>
+            <p class="pub-venue"><em>European Archives of Psychiatry and Clinical Neuroscience</em>, 277(1), Article 17 (2027; published online 15 Dec 2026).</p>
+            <div class="pub-actions">
+              <a class="action-chip" href="https://doi.org/10.1007/s00406-026-02441-5" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+              <a class="action-chip action-chip--code" href="https://github.com/hyeon-ho-hwang/eeg-microstate-unbiased-pli-nbs" target="_blank" rel="noopener noreferrer">Code &nearr;</a>
+              <button class="action-chip bibtex-toggle" type="button" data-target="bib-eapcn2027" aria-expanded="false">BibTeX</button>
+            </div>
+            <div id="bib-eapcn2027" class="bibtex-drawer" hidden>
+              <div class="bibtex-bar">
+                <span>BibTeX</span>
+                <button class="copy-btn" type="button" data-copy="bib-eapcn2027-code">Copy</button>
+              </div>
+              <pre id="bib-eapcn2027-code">@article{hwang2027microstate,
+  author  = {Hwang, Hyeon-Ho and Choi, Kang-Min and Yang, Chaeyeon and Kim, Seunghu and Kim, Sungkean and Lee, Seung-Hwan},
+  title   = {Shared and distinct {EEG} microstate patterns and functional connectivity in major depressive disorder, bipolar disorder, and schizophrenia},
+  journal = {European Archives of Psychiatry and Clinical Neuroscience},
+  year    = {2027},
+  volume  = {277},
+  number  = {1},
+  pages   = {17},
+  doi     = {10.1007/s00406-026-02441-5}
+}</pre>
+            </div>
+          </li>
+
+          <li class="pub-item" data-role="first" data-code="true">
+            <div class="pub-header">
+              <span class="pub-year">2026</span>
+              <span class="pub-role">First Author</span>
+            </div>
+            <h3 class="pub-title">Machine learning-based prediction of bipolar II disorder conversion in major depressive disorder using spatiotemporal EEG analysis: a 3-year prospective cohort study</h3>
+            <p class="pub-authors"><strong>Hyeon-Ho Hwang</strong>, Sungkean Kim, Ji Sun Kim</p>
+            <p class="pub-venue"><em>International Journal of Bipolar Disorders</em> (2026; published online 19 Nov 2026, article in press).</p>
+            <div class="pub-actions">
+              <a class="action-chip" href="https://doi.org/10.1186/s40345-026-00448-4" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+              <a class="action-chip action-chip--code" href="https://github.com/hyeon-ho-hwang/eeg-stibs-bd2-conversion" target="_blank" rel="noopener noreferrer">Code &nearr;</a>
+              <button class="action-chip bibtex-toggle" type="button" data-target="bib-ijbd2026" aria-expanded="false">BibTeX</button>
+            </div>
+            <div id="bib-ijbd2026" class="bibtex-drawer" hidden>
+              <div class="bibtex-bar">
+                <span>BibTeX</span>
+                <button class="copy-btn" type="button" data-copy="bib-ijbd2026-code">Copy</button>
+              </div>
+              <pre id="bib-ijbd2026-code">@article{hwang2026ijbd,
+  author  = {Hwang, Hyeon-Ho and Kim, Sungkean and Kim, Ji Sun},
+  title   = {Machine learning-based prediction of bipolar {II} disorder conversion in major depressive disorder using spatiotemporal {EEG} analysis: a 3-year prospective cohort study},
+  journal = {International Journal of Bipolar Disorders},
+  year    = {2026},
+  doi     = {10.1186/s40345-026-00448-4}
+}</pre>
+            </div>
+          </li>
+
+          <li class="pub-item" data-role="first" data-code="true">
+            <div class="pub-header">
+              <span class="pub-year">2026</span>
+              <span class="pub-role">First Author</span>
+            </div>
+            <h3 class="pub-title">Machine learning&ndash;based differentiation of major depressive disorder and bipolar disorder using entropy-derived EEG biomarkers in drug-na&iuml;ve patients</h3>
+            <p class="pub-authors"><strong>Hyeon-Ho Hwang</strong>, Kang-Min Choi, Hyeon-Ah Lee, Sungkean Kim, Ji Sun Kim</p>
+            <p class="pub-venue"><em>CNS Spectrums</em>, 31(1), e40 (2026).</p>
+            <div class="pub-actions">
+              <a class="action-chip" href="https://doi.org/10.1017/S1092852926100923" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+              <a class="action-chip action-chip--code" href="https://github.com/hyeon-ho-hwang/eeg-entropy-mdd-bd" target="_blank" rel="noopener noreferrer">Code &nearr;</a>
+              <button class="action-chip bibtex-toggle" type="button" data-target="bib-cns2026" aria-expanded="false">BibTeX</button>
+            </div>
+            <div id="bib-cns2026" class="bibtex-drawer" hidden>
+              <div class="bibtex-bar">
+                <span>BibTeX</span>
+                <button class="copy-btn" type="button" data-copy="bib-cns2026-code">Copy</button>
+              </div>
+              <pre id="bib-cns2026-code">@article{hwang2026cns,
+  author  = {Hwang, Hyeon-Ho and Choi, Kang-Min and Lee, Hyeon-Ah and Kim, Sungkean and Kim, Ji Sun},
+  title   = {Machine learning--based differentiation of major depressive disorder and bipolar disorder using entropy-derived {EEG} biomarkers in drug-na{\"i}ve patients},
+  journal = {CNS Spectrums},
+  year    = {2026},
+  volume  = {31},
+  number  = {1},
+  pages   = {e40},
+  doi     = {10.1017/S1092852926100923}
+}</pre>
+            </div>
+          </li>
+
+          <li class="pub-item" data-role="co-first" data-code="true">
+            <div class="pub-header">
+              <span class="pub-year">2026</span>
+              <span class="pub-role">Co-First Author</span>
+            </div>
+            <h3 class="pub-title">Permutation entropy analysis of EEG during a Go/No-Go task to differentiate patients with suicide attempt from those with suicidal ideation in major depressive disorder</h3>
+            <p class="pub-authors"><strong>Hyeon-Ho Hwang*</strong>, Sungkean Kim*, Se-Hoon Shim, Ji Sun Kim</p>
+            <p class="pub-venue"><em>European Archives of Psychiatry and Clinical Neuroscience</em>, 276(5), 2521&ndash;2535 (2026).</p>
+            <div class="pub-actions">
+              <a class="action-chip" href="https://doi.org/10.1007/s00406-026-02217-x" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+              <a class="action-chip action-chip--code" href="https://github.com/hyeon-ho-hwang/eeg-gonogo-permutation-entropy" target="_blank" rel="noopener noreferrer">Code &nearr;</a>
+              <button class="action-chip bibtex-toggle" type="button" data-target="bib-gonogo2026" aria-expanded="false">BibTeX</button>
+            </div>
+            <div id="bib-gonogo2026" class="bibtex-drawer" hidden>
+              <div class="bibtex-bar">
+                <span>BibTeX</span>
+                <button class="copy-btn" type="button" data-copy="bib-gonogo2026-code">Copy</button>
+              </div>
+              <pre id="bib-gonogo2026-code">@article{hwang2026gonogo,
+  author  = {Hwang, Hyeon-Ho and Kim, Sungkean and Shim, Se-Hoon and Kim, Ji Sun},
+  title   = {Permutation entropy analysis of {EEG} during a {Go/No-Go} task to differentiate patients with suicide attempt from those with suicidal ideation in major depressive disorder},
+  journal = {European Archives of Psychiatry and Clinical Neuroscience},
+  year    = {2026},
+  volume  = {276},
+  number  = {5},
+  pages   = {2521--2535},
+  doi     = {10.1007/s00406-026-02217-x}
+}</pre>
+            </div>
+          </li>
+
+          <li class="pub-item" data-role="co-first" data-code="false">
+            <div class="pub-header">
+              <span class="pub-year">2025</span>
+              <span class="pub-role">Co-First Author</span>
+            </div>
+            <h3 class="pub-title">EEG microstate and functional connectivity analyses for differentiating suicide attempt from suicidal ideation in major depressive disorder</h3>
+            <p class="pub-authors"><strong>Hyeon-Ho Hwang*</strong>, Sungkean Kim*, Se-Hoon Shim, Ji Sun Kim</p>
+            <p class="pub-venue"><em>Journal of Psychiatry and Neuroscience</em>, 50(6), E351&ndash;E360 (2025).</p>
+            <div class="pub-actions">
+              <a class="action-chip" href="https://doi.org/10.1139/jpn-25-0078" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+              <button class="action-chip bibtex-toggle" type="button" data-target="bib-jpn2025" aria-expanded="false">BibTeX</button>
+            </div>
+            <div id="bib-jpn2025" class="bibtex-drawer" hidden>
+              <div class="bibtex-bar">
+                <span>BibTeX</span>
+                <button class="copy-btn" type="button" data-copy="bib-jpn2025-code">Copy</button>
+              </div>
+              <pre id="bib-jpn2025-code">@article{hwang2025jpn,
+  author  = {Hwang, Hyeon-Ho and Kim, Sungkean and Shim, Se-Hoon and Kim, Ji Sun},
+  title   = {{EEG} microstate and functional connectivity analyses for differentiating suicide attempt from suicidal ideation in major depressive disorder},
+  journal = {Journal of Psychiatry and Neuroscience},
+  year    = {2025},
+  volume  = {50},
+  number  = {6},
+  pages   = {E351--E360},
+  doi     = {10.1139/jpn-25-0078}
+}</pre>
+            </div>
+          </li>
+
+          <li class="pub-item" data-role="first" data-code="true">
+            <div class="pub-header">
+              <span class="pub-year">2025</span>
+              <span class="pub-role">First Author</span>
+            </div>
+            <h3 class="pub-title">Machine learning-based differentiation of schizophrenia and bipolar disorder using multiscale fuzzy entropy and relative power from resting-state EEG</h3>
+            <p class="pub-authors"><strong>Hyeon-Ho Hwang</strong>, Kang-Min Choi, Sungkean Kim, Seung-Hwan Lee</p>
+            <p class="pub-venue"><em>Translational Psychiatry</em>, 15(1), 144 (2025).</p>
+            <div class="pub-actions">
+              <a class="action-chip" href="https://doi.org/10.1038/s41398-025-03354-y" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+              <a class="action-chip action-chip--code" href="https://github.com/hyeon-ho-hwang/eeg-mfe-rp-sz-bd" target="_blank" rel="noopener noreferrer">Code &nearr;</a>
+              <button class="action-chip bibtex-toggle" type="button" data-target="bib-tp2025" aria-expanded="false">BibTeX</button>
+            </div>
+            <div id="bib-tp2025" class="bibtex-drawer" hidden>
+              <div class="bibtex-bar">
+                <span>BibTeX</span>
+                <button class="copy-btn" type="button" data-copy="bib-tp2025-code">Copy</button>
+              </div>
+              <pre id="bib-tp2025-code">@article{hwang2025tp,
+  author  = {Hwang, Hyeon-Ho and Choi, Kang-Min and Kim, Sungkean and Lee, Seung-Hwan},
+  title   = {Machine learning-based differentiation of schizophrenia and bipolar disorder using multiscale fuzzy entropy and relative power from resting-state {EEG}},
+  journal = {Translational Psychiatry},
+  year    = {2025},
+  volume  = {15},
+  number  = {1},
+  pages   = {144},
+  doi     = {10.1038/s41398-025-03354-y}
+}</pre>
+            </div>
+          </li>
+
+          <li class="pub-item" data-role="co-author" data-code="false">
+            <div class="pub-header">
+              <span class="pub-year">2025</span>
+              <span class="pub-role">Co-Author</span>
+            </div>
+            <h3 class="pub-title">Association between the functional brain network and antidepressant responsiveness in patients with major depressive disorders: a resting-state EEG study</h3>
+            <p class="pub-authors">Kang-Min Choi, <strong>Hyeon-Ho Hwang</strong>, Chaeyeon Yang, Bori Jung, Chang-Hwan Im, Seung-Hwan Lee</p>
+            <p class="pub-venue"><em>Psychological Medicine</em>, 55, e25 (2025).</p>
+            <div class="pub-actions">
+              <a class="action-chip" href="https://doi.org/10.1017/S0033291724003477" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+              <button class="action-chip bibtex-toggle" type="button" data-target="bib-pm2025" aria-expanded="false">BibTeX</button>
+            </div>
+            <div id="bib-pm2025" class="bibtex-drawer" hidden>
+              <div class="bibtex-bar">
+                <span>BibTeX</span>
+                <button class="copy-btn" type="button" data-copy="bib-pm2025-code">Copy</button>
+              </div>
+              <pre id="bib-pm2025-code">@article{choi2025pm,
+  author  = {Choi, Kang-Min and Hwang, Hyeon-Ho and Yang, Chaeyeon and Jung, Bori and Im, Chang-Hwan and Lee, Seung-Hwan},
+  title   = {Association between the functional brain network and antidepressant responsiveness in patients with major depressive disorders: a resting-state {EEG} study},
+  journal = {Psychological Medicine},
+  year    = {2025},
+  volume  = {55},
+  pages   = {e25},
+  doi     = {10.1017/S0033291724003477}
+}</pre>
+            </div>
+          </li>
+
+          <li class="pub-item" data-role="co-first" data-code="false">
+            <div class="pub-header">
+              <span class="pub-year">2024</span>
+              <span class="pub-role">Co-First Author</span>
+            </div>
+            <h3 class="pub-title">Comparative analysis of resting-state EEG-based multiscale entropy between schizophrenia and bipolar disorder</h3>
+            <p class="pub-authors"><strong>Hyeon-Ho Hwang*</strong>, Kang-Min Choi*, Chang-Hwan Im, Chaeyeon Yang, Sungkean Kim, Seung-Hwan Lee</p>
+            <p class="pub-venue"><em>Progress in Neuro-Psychopharmacology and Biological Psychiatry</em>, 134, 111048 (2024).</p>
+            <div class="pub-actions">
+              <a class="action-chip" href="https://doi.org/10.1016/j.pnpbp.2024.111048" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+              <button class="action-chip bibtex-toggle" type="button" data-target="bib-pnpbp2024" aria-expanded="false">BibTeX</button>
+            </div>
+            <div id="bib-pnpbp2024" class="bibtex-drawer" hidden>
+              <div class="bibtex-bar">
+                <span>BibTeX</span>
+                <button class="copy-btn" type="button" data-copy="bib-pnpbp2024-code">Copy</button>
+              </div>
+              <pre id="bib-pnpbp2024-code">@article{hwang2024pnpbp,
+  author  = {Hwang, Hyeon-Ho and Choi, Kang-Min and Im, Chang-Hwan and Yang, Chaeyeon and Kim, Sungkean and Lee, Seung-Hwan},
+  title   = {Comparative analysis of resting-state {EEG}-based multiscale entropy between schizophrenia and bipolar disorder},
+  journal = {Progress in Neuro-Psychopharmacology and Biological Psychiatry},
+  year    = {2024},
+  volume  = {134},
+  pages   = {111048},
+  doi     = {10.1016/j.pnpbp.2024.111048}
+}</pre>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="code" class="section">
+        <h2 class="section-title">
+          <span>Open-Source Research Code</span>
+          <span class="section-subtitle">5 public repositories</span>
+        </h2>
+
+        <div class="repo-grid">
+          <article class="repo-card">
+            <div class="repo-top">
+              <a class="repo-name" href="https://github.com/hyeon-ho-hwang/eeg-entropy-mdd-bd" target="_blank" rel="noopener noreferrer">eeg-entropy-mdd-bd &nearr;</a>
+              <div class="repo-tags">
+                <span class="repo-tag">MATLAB</span>
+                <span class="repo-tag">Python</span>
+                <span class="repo-tag">MIT</span>
+              </div>
+            </div>
+            <p class="repo-desc">Band-scale multiscale sample entropy, cross-sample entropy, wild-bootstrap ANCOVA, and leakage-controlled repeated nested cross-validation for differentiating major depressive disorder and bipolar disorder.</p>
+            <p class="repo-meta"><em>CNS Spectrums</em> (2026) &middot; <a href="https://doi.org/10.1017/S1092852926100923" target="_blank" rel="noopener noreferrer">10.1017/S1092852926100923</a></p>
+          </article>
+
+          <article class="repo-card">
+            <div class="repo-top">
+              <a class="repo-name" href="https://github.com/hyeon-ho-hwang/eeg-stibs-bd2-conversion" target="_blank" rel="noopener noreferrer">eeg-stibs-bd2-conversion &nearr;</a>
+              <div class="repo-tags">
+                <span class="repo-tag">MATLAB</span>
+                <span class="repo-tag">Python</span>
+                <span class="repo-tag">MIT</span>
+              </div>
+            </div>
+            <p class="repo-desc">Spatiotemporal information-based similarity (STIBS/braSTIBS), Welch/permutation group statistics, and repeated nested cross-validation with SHAP attribution for predicting bipolar II conversion in major depressive disorder.</p>
+            <p class="repo-meta"><em>International Journal of Bipolar Disorders</em> (2026) &middot; <a href="https://doi.org/10.1186/s40345-026-00448-4" target="_blank" rel="noopener noreferrer">10.1186/s40345-026-00448-4</a></p>
+          </article>
+
+          <article class="repo-card">
+            <div class="repo-top">
+              <a class="repo-name" href="https://github.com/hyeon-ho-hwang/eeg-microstate-unbiased-pli-nbs" target="_blank" rel="noopener noreferrer">eeg-microstate-unbiased-pli-nbs &nearr;</a>
+              <div class="repo-tags">
+                <span class="repo-tag">MATLAB</span>
+                <span class="repo-tag">MIT</span>
+              </div>
+            </div>
+            <p class="repo-desc">Five-class resting-state EEG microstate temporal analysis, finite-sample-unbiased squared phase lag index, and hierarchical nonparametric combination network-based statistic (NPC-NBS) across HC, MDD, BD, and SZ.</p>
+            <p class="repo-meta"><em>European Archives of Psychiatry and Clinical Neuroscience</em> (2027, online 2026) &middot; <a href="https://doi.org/10.1007/s00406-026-02441-5" target="_blank" rel="noopener noreferrer">10.1007/s00406-026-02441-5</a></p>
+          </article>
+
+          <article class="repo-card">
+            <div class="repo-top">
+              <a class="repo-name" href="https://github.com/hyeon-ho-hwang/eeg-gonogo-permutation-entropy" target="_blank" rel="noopener noreferrer">eeg-gonogo-permutation-entropy &nearr;</a>
+              <div class="repo-tags">
+                <span class="repo-tag">MATLAB</span>
+                <span class="repo-tag">MIT</span>
+              </div>
+            </div>
+            <p class="repo-desc">Time-resolved trial-pooled multiscale permutation entropy, cluster-based permutation testing, Freedman&ndash;Lane robust ANCOVA, and TOST equivalence sensitivity pipelines for Go/No-Go EEG in suicidal behavior.</p>
+            <p class="repo-meta"><em>European Archives of Psychiatry and Clinical Neuroscience</em> (2026) &middot; <a href="https://doi.org/10.1007/s00406-026-02217-x" target="_blank" rel="noopener noreferrer">10.1007/s00406-026-02217-x</a></p>
+          </article>
+
+          <article class="repo-card">
+            <div class="repo-top">
+              <a class="repo-name" href="https://github.com/hyeon-ho-hwang/eeg-mfe-rp-sz-bd" target="_blank" rel="noopener noreferrer">eeg-mfe-rp-sz-bd &nearr;</a>
+              <div class="repo-tags">
+                <span class="repo-tag">MATLAB</span>
+                <span class="repo-tag">Python</span>
+                <span class="repo-tag">MIT</span>
+              </div>
+            </div>
+            <p class="repo-desc">Multiscale fuzzy entropy, regional relative power, sinusoidal scale-frequency simulation, and nested leave-one-out cross-validation with Fisher score ranking and sigmoid SVM for differentiating schizophrenia and bipolar disorder.</p>
+            <p class="repo-meta"><em>Translational Psychiatry</em> (2025) &middot; <a href="https://doi.org/10.1038/s41398-025-03354-y" target="_blank" rel="noopener noreferrer">10.1038/s41398-025-03354-y</a></p>
+          </article>
+        </div>
+
+        <p class="code-disclaimer">
+          All repositories distribute research implementations and synthetic verification examples only. No clinical recordings or participant-level data are included.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-copy">&copy; 2027 Hyeon-Ho Hwang &middot; Department of Human-Computer Interaction, Hanyang University</p>
+      <a class="footer-hyu-link" href="https://dhl.hanyang.ac.kr/" target="_blank" rel="noopener noreferrer" aria-label="Hanyang University Digital Healthcare Laboratory">
+        <img class="footer-hyu-logo hyu-logo-light" src="assets/img/hyu-logo-blue.png" alt="Hanyang University" height="17">
+        <img class="footer-hyu-logo hyu-logo-dark" src="assets/img/hyu-logo-white.png" alt="Hanyang University" height="17">
+      </a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
