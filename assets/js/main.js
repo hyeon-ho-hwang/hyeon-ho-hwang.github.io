@@ -70,6 +70,8 @@
     });
 
     document.querySelectorAll(".copy-btn[data-copy]").forEach((btn) => {
+      const orig = btn.textContent;
+      let resetTimer;
       btn.addEventListener("click", async () => {
         const pre = document.getElementById(btn.getAttribute("data-copy"));
         if (!pre) return;
@@ -97,9 +99,9 @@
           }
           document.body.removeChild(ta);
         }
-        const orig = btn.textContent;
+        clearTimeout(resetTimer);
         btn.textContent = copied ? "Copied" : "Copy failed";
-        setTimeout(() => {
+        resetTimer = setTimeout(() => {
           btn.textContent = orig;
         }, 1600);
       });
