@@ -791,7 +791,7 @@ img {
 .code-disclaimer {
   margin-top: 16px;
   font-size: 0.84rem;
-  color: var(--text-muted);
+  color: var(--text-secondary);
   padding: 10px 14px;
   background-color: var(--surface-subtle);
   border-left: 2px solid var(--border-strong);
